@@ -39,4 +39,4 @@ its copy with its own command: `npx skills update`, `claude plugin update hushru
 hushrun` or `gh skill update`. A copy that is out of date still works: hushrun says so, in
 `hushrun guide` and `hushrun ready`.
 
-This is hushrun 0.24.0, skill revision 5. MIT licensed: see LICENSE.
+This is hushrun 0.25.0, skill revision 5. MIT licensed: see LICENSE.
